@@ -2,7 +2,7 @@
 
 ### Features
 - Web browsing and tab management
-- Saturn home page
+- Saturn home & settings page
 - Settings persistence
 - Restore open tabs on restart
 
