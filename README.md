@@ -6,8 +6,10 @@
 - Settings persistence
 - Restore open tabs on restart
 
+
+
 ### Installation
-1. Download `Saturn-0.1.1-windows.zip`.
+1. Download `Saturn-0.2.0-windows.zip`.
 2. Extract .zip file.
 3. Run `Saturn.exe`.
 
