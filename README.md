@@ -1,16 +1,84 @@
-## Saturn Browser
+# Saturn
 
-### Features
-- Web browsing and tab management
-- Saturn home & settings page
-- Settings persistence
-- Restore open tabs on restart
+#### Your day and your web, in one window.
 
+Productivity app with a browser built into it. Tasks, calendar, workspaces and web pages, in the same place.
 
+## Why Saturn?
+A day at the computer is spread over multiple pages, a calendar and a to-do list. Saturn puts them in the same window, with the same look. Open it and you see what is planned today and the pages you left opened from yesterday.
 
-### Installation
-1. Download `Saturn-0.2.0-windows.zip`.
-2. Extract .zip file.
+## Features
+
+### Dashboard
+
+- **Your day in one sentence**: the tasks due, the late ones and your next event
+- The pages you left open, recent pages and bookmarks
+- Shortcut to the sites you open every days
+- Today's tasks, checked off on the spot
+
+### Browser
+
+- Tabs in the sidebar, bookmarks in groups, history and downlaods
+- **Workspaces**: a name and its pages. Switch from *Studies* to *Personal* and the right tabs come back
+- Your choice of search engine: Google, Ecosia, DuckDuckGo, Brave, Bing, Startpage or Qwant
+- Runs on Chromium, through QtWebEngine
+
+### Tasks and Calendar
+
+- Tasks with a date, a priority, a note and lists
+- Month, week and day views, with event reminders
+- They work together: your tasks show up in the calendar, at their date
+
+### Make it yours
+
+- 20 dark and light themes, any accent color, and a mode that follows Windows
+- Optional touches for the title bar: a gradient, a pattern, small hanging charms
+
+### And Titan
+
+A small planet that walks around Saturn's own pages, warns you when an event is close and cheers when you finish a task. It never covers a website, and it only comes if you invite it.
+
+## Install
+
+1. Download `Saturn-<version>-windows.zip` from the [latest release](https://github.com/38x83/Saturn-Releases/releases/latest).
+2. Extract it where you want to keep it, but not in `%LOCALAPPDATA%\Saturn`: Saturn keeps its data there.
 3. Run `Saturn.exe`.
 
-**Experimental release:** Bugs and unexpected behavior may still occur.
+Saturn then checks for new versions by itself. When it can, an update downloads only the files that changed.
+
+> [!NOTE]
+> Saturn is an early version, so expect a few rough edges. The app is not signed, so Windows may show a warning at the first launch. Each release comes with a `.sha256` file to check your download.
+
+## Your data
+
+There is no Saturn account. Your tasks, events, bookmarks, history and settings are files on your computer, in `%LOCALAPPDATA%\Saturn`. Saturn contacts GitHub to look for updates. Search suggestions, which send what you type to your search engine, are off by default.
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+1` to `Ctrl+5` | Dashboard, Browser, Tasks, Calendar, Settings |
+| `Ctrl+²` | Next module (the key above `Tab`), with `Shift` for the previous one |
+| `Ctrl+B` | Shrink or expand the sidebar |
+| `Ctrl+T` / `Ctrl+W` | New tab / close tab |
+| `Ctrl+Tab` | Next tab |
+| `Ctrl+L` | Address bar |
+| `Ctrl+R` | Reload |
+| `Ctrl+H` / `Ctrl+J` | History / downloads |
+
+## Roadmap
+
+- [-] Dashboard, Browser
+- [-] Tasks, Calendar
+- [-] Workspaces
+- [ ] Interface in French
+- [ ] Notes
+- [ ] Repeated tasks and events, calendar import
+
+## Credits
+
+Built with [PySide6](https://doc.qt.io/qtforpython-6/) and QtWebEngine. Icons by [Lucide](https://lucide.dev).
+
+## License
+
+Saturn is free to use, but it is not open source. See [LICENSE](LICENSE).
