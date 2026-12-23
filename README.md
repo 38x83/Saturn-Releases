@@ -27,10 +27,12 @@ A day at the computer is spread over multiple pages, a calendar and a to-do list
 
 - **Your day in one sentence**: the tasks due, the late ones and your next event
 - The pages you left open, recent pages and bookmarks
-- Shortcut to the sites you open every days
+- Shortcuts to the sites you open every day
 - Today's tasks, checked off on the spot
 
 ### Browser
+
+<p><img src="screenshots/browser.png" width="900" alt="The browser: tabs, bookmarks and the current workspace in the sidebar"></p>
 
 - Tabs in the sidebar, bookmarks in groups, history and downlaods
 - **Workspaces**: a name and its pages. Switch from *Studies* to *Personal* and the right tabs come back
@@ -39,18 +41,33 @@ A day at the computer is spread over multiple pages, a calendar and a to-do list
 
 ### Tasks and Calendar
 
+<table>
+<tr>
+<td width="50%"><img src="screenshots/tasks.png" alt="Tasks: the late ones first, then today's, with their list and priority"></td>
+<td width="50%"><img src="screenshots/calendar.png" alt="Calendar: a week of events, with the tasks of each day above"></td>
+</tr>
+</table>
+
 - Tasks with a date, a priority, a note and lists
 - Month, week and day views, with event reminders
 - They work together: your tasks show up in the calendar, at their date
 
 ### Make it yours
 
+<p><img src="screenshots/themes.png" width="900" alt="The Dashboard in four of the themes: Nord, Catppuccin Latte, Forest and Rosé Pine"></p>
+
 - 20 dark and light themes, any accent color, and a mode that follows Windows
 - Optional touches for the title bar: a gradient, a pattern, small hanging charms
 
+<p><img src="screenshots/personalization.png" width="900" alt="Settings, Personalization: a starry title bar with a moon and a rocket hanging from it"></p>
+
 ### And Titan
 
+<img src="screenshots/titan.png" width="130" align="right" alt="Titan, a small smiling planet with a ring">
+
 A small planet that walks around Saturn's own pages, warns you when an event is close and cheers when you finish a task. It never covers a website, and it only comes if you invite it.
+
+<br clear="right">
 
 ## Install
 
