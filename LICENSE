@@ -1,0 +1,45 @@
+Saturn License
+Copyright (c) 2026 38x83. All rights reserved.
+
+This license covers the Saturn application, its name, its companion
+character and its screenshots ("Saturn"), except the components listed in
+section 3. By using Saturn, you accept these terms.
+
+1. What you may do
+   You may download, install and use Saturn free of charge, on as many
+   computers as you like, for personal or professional use. You may keep
+   backup copies, and share screenshots or videos of Saturn.
+
+2. What you may not do without written permission
+   - sell, rent or sublicense Saturn;
+   - redistribute Saturn, changed or not. Share the link to the official
+     releases page instead:
+     https://github.com/38x83/Saturn-Releases/releases
+   - present Saturn, or a changed version of it, as your own work;
+   - decompile or reverse engineer Saturn, except where the law or
+     section 3 allows it.
+
+3. Third-party components
+   Saturn includes components made by others, such as Python, Qt, PySide6,
+   Chromium (through QtWebEngine), the Lucide icons and the application
+   icon, which comes from Flaticon. They remain under their own licenses, and nothing here limits the rights those licenses
+   give you. In particular, you may replace the components under the GNU
+   LGPL with your own modified versions, and reverse engineer Saturn as
+   needed to debug those modifications.
+
+4. Your data
+   What you create in Saturn (tasks, events, bookmarks, settings) is yours.
+
+5. No warranty
+   Saturn is provided "as is", without warranty of any kind, express or
+   implied, including fitness for a particular purpose. Keep a copy of
+   anything important.
+
+6. Liability
+   To the extent permitted by law, the author is not liable for any damage
+   or loss of data resulting from the use of Saturn. Nothing here limits
+   rights that the law does not allow to be limited.
+
+7. End of the license
+   This license ends if you do not respect its terms. You must then stop
+   using Saturn and delete your copies.
