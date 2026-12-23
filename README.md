@@ -1,8 +1,22 @@
+<div align="center">
+
+<img src="screenshots/logo.png" width="96" alt="Saturn logo">
+
 # Saturn
 
 #### Your day and your web, in one window.
 
 Productivity app with a browser built into it. Tasks, calendar, workspaces and web pages, in the same place.
+
+[![Latest release](https://img.shields.io/github/v/release/38x83/Saturn-Releases?label=release&color=a970ff)](https://github.com/38x83/Saturn-Releases/releases/latest)
+![Windows](https://img.shields.io/badge/platform-Windows-4c8bf5)
+![Early version](https://img.shields.io/badge/status-early%20version-e0a03f)
+
+[**Download**](https://github.com/38x83/Saturn-Releases/releases/latest) - [Features](#features) - [Install](#install) - [Shortcuts](#keyboard-shortcuts) - [Roadmap](#roadmap)
+
+<img src="screenshots/dashboard.png" width="900" alt="The Dashboard: a greeting, the day in one sentence, open pages, today's tasks and events, and shortcuts">
+
+</div>
 
 ## Why Saturn?
 A day at the computer is spread over multiple pages, a calendar and a to-do list. Saturn puts them in the same window, with the same look. Open it and you see what is planned today and the pages you left opened from yesterday.
